@@ -210,4 +210,4 @@ SentinelEdge demonstrates a practical AWS infrastructure implementation combinin
 **AWS Region:** Asia Pacific (Sydney) – `ap-southeast-2`  
 **Focus:** Cloud Security | AWS Networking | High Availability | Threat Detection | DNS | SSL/TLS | Monitoring
 
-*Implementation claims should be supported by screenshots from the AWS console. CloudTrail trail configuration and GuardDuty coverage can vary by region and account.*
+
