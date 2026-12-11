@@ -1,6 +1,6 @@
 # 🛡️ SentinelEdge – Secure & Highly Available AWS Web Application Architecture
 
-
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/nikhilthakare2389/sentineledge-aws?utm_source=readme&utm_medium=badge)
 
 **SentinelEdge** is a secure, scalable, and highly available cloud infrastructure project built using Amazon Web Services (AWS).
 
